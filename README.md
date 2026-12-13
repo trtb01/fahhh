@@ -39,7 +39,7 @@ brew install feh
 Clone or download this repository, then run the installer:
 
 ```sh
-git clone https://github.com/<your-username>/fahhh.git
+git clone https://github.com/trtb01/fahhh.git
 cd fahhh
 ./install.sh
 ```
