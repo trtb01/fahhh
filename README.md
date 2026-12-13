@@ -6,6 +6,10 @@ A fun, lazy-friendly wrapper for `feh -F -Z` — open images **fullscreen** (`-F
 fahhh
 ```
 
+## Why
+
+Because im lazy, and also  bcuz hehehehehehehehe funnyyyyyyyy ahhhhhh
+
 ## Requirements
 
 - [`feh`](https://feh.finalrewind.org/)
