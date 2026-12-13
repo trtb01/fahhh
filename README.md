@@ -1,5 +1,7 @@
 # fahhh
 
+[https://i.giphy.com/cbwM0b7UutZxkYit1k.webp]!
+
 A fun, lazy-friendly wrapper for `feh -F -Z` — open images **fullscreen** (`-F`) and **auto-zoomed** (`-Z`) without having to type flags every time.
 
 ```sh
